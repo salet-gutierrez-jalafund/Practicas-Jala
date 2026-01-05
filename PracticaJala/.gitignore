@@ -1,0 +1,23 @@
+# Binarios y objetos
+[Bb]in/
+[Oo]bj/
+
+# Configuraciones de usuario
+*.user
+*.suo
+
+# Visual Studio
+.vs/
+
+# Resultados de compilación
+[Dd]ebug/
+[Rr]elease/
+
+# Paquetes NuGet
+**/[Pp]ackages/*
+*.nupkg
+.nuget/
+
+# .NET Core
+*.runtimeconfig.json
+appsettings.*.json
